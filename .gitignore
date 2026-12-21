@@ -1,0 +1,5 @@
+.env
+data/raw/powiaty-max.geojson
+src/test.py
+src/find_variables.py
+src/test_mcda.py

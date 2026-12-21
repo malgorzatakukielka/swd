@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+geopandas
+plotly
+requests
+python-dotenv
+scipy
