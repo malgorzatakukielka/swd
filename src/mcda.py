@@ -15,17 +15,18 @@ class VariableMeta:
 # Konfiguracja 16 wskaźników diagnostycznych (4 kategorie x 4 zmienne)
 DEFAULT_VARIABLES_META: list[VariableMeta] = [
     # 1. Rynek pracy i kapitał ludzki
+# 1. Rynek pracy i kapitał ludzki
     VariableMeta("X1_bezrobocie", "Stopa bezrobocia rejestrowanego [%]", "Rynek pracy", "D"),
     VariableMeta("X2_wynagrodzenie", "Przeciętne wynagrodzenie brutto (Polska=100) [%]", "Rynek pracy", "S"),
-    VariableMeta("X3_pracujacy", "Pracujący na 1000 ludności", "Rynek pracy", "S"),
+    VariableMeta("X3_dlugotrwale_bezrob", "Bezrobotni długotrwale w % bezrobotnych ogółem [%]", "Rynek pracy", "D"),
     VariableMeta("X4_udzial_bezrobotnych", "Bezrobotni w ludności w wieku prod. [%]", "Rynek pracy", "D"),
 
     # 2. Przedsiębiorczość i rozwój gospodarczy
     VariableMeta("X5_regon_ogolem", "Podmioty REGON na 10 tys. ludności", "Gospodarka", "S"),
     VariableMeta("X6_regon_nowe", "Nowo zarejestrowane podmioty na 10 tys. ludności", "Gospodarka", "S"),
     VariableMeta("X7_inwestycje_przeds", "Nakłady inwestycyjne przedsiębiorstw na 1 mieszk. [zł]", "Gospodarka", "S"),
-    VariableMeta("X8_produkcja_przem", "Produkcja sprzedana przemysłu na 1 mieszk. [zł]", "Gospodarka", "S"),
-
+    VariableMeta("X8_regon_wykreslone", "Podmioty wykreślone z REGON na 10 tys. ludności", "Gospodarka", "D"),
+    
     # 3. Demografia i warunki mieszkaniowe
     VariableMeta("X9_saldo_migracji", "Saldo migracji na 1000 ludności", "Demografia i mieszkania", "S"),
     VariableMeta("X10_przyrost_naturalny", "Przyrost naturalny na 1000 ludności", "Demografia i mieszkania", "S"),

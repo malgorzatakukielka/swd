@@ -3,3 +3,5 @@ data/raw/powiaty-max.geojson
 src/test.py
 src/find_variables.py
 src/test_mcda.py
+src/__pycache__/mcda.cpython-311.pyc
+src/__pycache__/mcda.cpython-314.pyc
